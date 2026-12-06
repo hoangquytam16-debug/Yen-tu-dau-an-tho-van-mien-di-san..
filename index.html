@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Khám phá Yên Tử qua thơ văn, lịch sử, di sản, bản đồ tham quan và gợi ý ẩm thực địa phương.">
+<title>Yên Tử – Dấu ấn thơ văn và miền di sản</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#18372f;--green:#245c49;--moss:#6f8b68;--gold:#c89b52;--cream:#f7f5ee;--paper:#fffdf8;--muted:#68766e;--line:#e7e4d9;--shadow:0 18px 50px #173b2b12}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:var(--cream);color:var(--ink);font-family:"Be Vietnam Pro",sans-serif;line-height:1.7}a{color:inherit}button{font:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:#fbfaf4ed;backdrop-filter:blur(14px);border-bottom:1px solid #e8e5dc}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:.08em;font-size:14px;text-decoration:none;color:var(--green)}.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{text-decoration:none;font-size:13px;font-weight:600;color:#42584d}.navlinks a:hover{color:var(--gold)}.menu{display:none;background:none;border:0;font-size:25px;color:var(--green)}
+.hero{min-height:620px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#102e26e8 0%,#102e26a6 48%,#102e2630 100%),url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=2000&q=85") center/cover}
+.hero-inner{padding:100px 0;max-width:760px}.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#e7c88e;font-weight:700}.hero h1{font-family:"Playfair Display",serif;font-size:clamp(42px,6vw,76px);line-height:1.08;margin:18px 0 22px}.hero p{font-size:17px;max-width:620px;color:#f0f1e9}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px;border:1px solid transparent;cursor:pointer;transition:.2s}.btn-gold{background:var(--gold);color:#172e25}.btn-outline{border-color:#ffffff8a;color:white;margin-left:8px}.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}
+section{padding:86px 0}.section-kicker{color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}.section-title{font:700 clamp(30px,4vw,46px)/1.15 "Playfair Display",serif;margin:10px 0 16px;color:var(--ink)}.lead{max-width:760px;color:var(--muted);margin:0 0 34px}.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}.intro-art{min-height:350px;border-radius:22px;background:linear-gradient(0deg,#123c2d55,#123c2d10),url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85") center/cover;box-shadow:var(--shadow)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}.stat{padding:17px;background:var(--paper);border:1px solid var(--line);border-radius:14px}.stat strong{display:block;font:700 25px "Playfair Display",serif;color:var(--green)}.stat span{font-size:11px;color:var(--muted)}
+.soft{background:#efeee5}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 8px 26px #173b2b08}.card .num{color:var(--gold);font-weight:800;font-size:12px;letter-spacing:.12em}.card h3{font:700 22px "Playfair Display",serif;margin:9px 0;color:var(--green)}.card p{font-size:13px;color:var(--muted);margin:0}
+.quote{margin-top:26px;padding:28px 32px;border-left:3px solid var(--gold);background:#fffdf8;border-radius:0 14px 14px 0;color:#56685d}
+.heritage-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.heritage{padding:25px;border-radius:16px;background:var(--paper);border:1px solid var(--line)}.heritage small{color:var(--gold);font-weight:800;letter-spacing:.12em;text-transform:uppercase}.heritage h3{font:700 23px "Playfair Display",serif;margin:6px 0 8px}.heritage p{font-size:13px;color:var(--muted);margin:0}
+.map-layout{display:grid;grid-template-columns:.82fr 1.18fr;gap:24px;align-items:stretch}.map-panel{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px}.map-panel h3{font:700 24px "Playfair Display",serif;margin:0 0 10px}.map-panel p{color:var(--muted);font-size:13px}.map-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.map-actions .btn{font-size:12px;padding:11px 15px}.btn-green{background:var(--green);color:white}.btn-light{background:#e9eee8;color:var(--green)}.map-frame{border:0;width:100%;height:440px;border-radius:20px;box-shadow:var(--shadow);background:#e3e8df}.notice{font-size:11px!important;margin-top:14px}
+.food-head{display:flex;justify-content:space-between;align-items:end;gap:20px}.food-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.food-card{overflow:hidden;background:var(--paper);border:1px solid var(--line);border-radius:18px;display:flex;flex-direction:column}.food-photo{height:165px;background:linear-gradient(135deg,#d7dfd1,#f1e8d5);display:flex;align-items:center;justify-content:center;color:#607565;font-size:42px}.food-body{padding:20px;display:flex;flex-direction:column;flex:1}.food-body h3{font:700 20px "Playfair Display",serif;margin:0 0 6px}.food-body p{font-size:12px;color:var(--muted);margin:0 0 13px}.tag{display:inline-block;background:#edf1e9;color:#46634e;padding:5px 9px;border-radius:999px;font-size:10px;font-weight:700;margin-bottom:13px;align-self:flex-start}.food-links{display:flex;gap:14px;margin-top:auto;padding-top:12px}.food-links a{font-size:11px;font-weight:800;color:var(--green);text-decoration:none}.food-links a:hover{text-decoration:underline}
+.quiz{max-width:760px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:28px}.quiz-q{font-weight:700;font-size:17px;margin:0 0 16px}.answers{display:grid;grid-template-columns:1fr 1fr;gap:10px}.answer{padding:12px;border:1px solid var(--line);border-radius:10px;background:white;text-align:left;cursor:pointer;color:var(--ink)}.answer:hover{border-color:var(--gold)}.answer.correct{background:#e8f2e7;border-color:#6f9a6c}.answer.wrong{background:#f8e9e5;border-color:#c77c68}.quiz-result{font-size:13px;color:var(--muted);margin-top:14px;min-height:24px}.quiz-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:18px;font-size:12px;color:var(--muted)}
+footer{background:#17392f;color:#dce5dc;padding:42px 0}footer .foot{display:flex;justify-content:space-between;gap:24px;align-items:center}footer p{font-size:12px;color:#b9c9bd;margin:5px 0}
+@media(max-width:850px){.navlinks{display:none;position:absolute;top:74px;left:0;right:0;background:#fbfaf4;padding:18px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.intro-grid,.map-layout{grid-template-columns:1fr}.cards,.food-grid{grid-template-columns:repeat(2,1fr)}.map-frame{height:360px}}
+@media(max-width:560px){.wrap{width:min(100% - 28px,1160px)}section{padding:62px 0}.hero{min-height:560px}.hero-inner{padding:76px 0}.hero p{font-size:15px}.btn-outline{margin:10px 0 0}.cards,.food-grid,.heritage-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.food-head,footer .foot{display:block}.answers{grid-template-columns:1fr}.map-frame{height:320px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top">YÊN TỬ · MIỀN DI SẢN</a>
+<button class="menu" aria-label="Mở menu" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button>
+<nav class="navlinks">
+<a href="#gioi-thieu">Giới thiệu</a><a href="#tho-van">Thơ văn</a><a href="#di-san">Miền di sản</a><a href="#ban-do">Bản đồ</a><a href="#am-thuc">Ẩm thực</a><a href="#thu-thach">Thử thách</a>
+</nav></div></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-inner">
+<div class="eyebrow">Văn học kể chuyện · Di sản lưu dấu · Văn hóa lan tỏa</div>
+<h1>YÊN TỬ – DẤU ẤN THƠ VĂN VÀ MIỀN DI SẢN</h1>
+<p>Đi qua những trang thơ, gặp lại cảnh sắc núi rừng, dấu tích lịch sử và chiều sâu văn hóa của non thiêng Yên Tử.</p>
+<a class="btn btn-gold" href="#gioi-thieu">KHÁM PHÁ HÀNH TRÌNH ↗</a><a class="btn btn-outline" href="#ban-do">TÌM ĐƯỜNG ĐẾN YÊN TỬ</a>
+</div></section>
+
+<section id="gioi-thieu"><div class="wrap intro-grid">
+<div><div class="section-kicker">Lời mở đầu</div><h2 class="section-title">Một miền núi thiêng trong dòng chảy văn học</h2>
+<p class="lead">Yên Tử là không gian văn hóa có khả năng khơi gợi cảm hứng sáng tác qua nhiều thời kỳ. Cảnh quan núi rừng, lịch sử Phật giáo, dấu tích kiến trúc và câu chuyện về những nhân vật lịch sử đã tạo nên nguồn chất liệu phong phú cho văn học. Mỗi tác phẩm là một cách nhìn, một lát cắt nghệ thuật và một đóng góp vào quá trình hình thành hình tượng Yên Tử.</p>
+<div class="stats"><div class="stat"><strong>08</strong><span>Tác phẩm văn học tiêu biểu</span></div><div class="stat"><strong>03</strong><span>Lớp giá trị: cảnh quan, lịch sử, tư tưởng</span></div><div class="stat"><strong>1299</strong><span>Dấu mốc gắn với Thiền phái Trúc Lâm</span></div></div></div>
+<div class="intro-art" role="img" aria-label="Phong cảnh núi rừng"></div>
+</div></section>
+
+<section id="tho-van" class="soft"><div class="wrap">
+<div class="section-kicker">Không gian văn học</div><h2 class="section-title">Thơ văn Yên Tử</h2>
+<p class="lead">Khám phá hành trình hình tượng Yên Tử từ thơ trung đại đến những sáng tác hiện đại. Mỗi tác phẩm là một cách tiếp cận cảnh sắc, lịch sử và đời sống tinh thần của vùng non thiêng.</p>
+<div class="cards">
+<article class="card"><span class="num">01 · THƠ TRUNG ĐẠI</span><h3>Yên Tử sơn Hoa Yên tự</h3><p>Tác phẩm gợi mở vẻ đẹp cảnh quan chùa Hoa Yên, nơi thiên nhiên và không gian Phật giáo hòa quyện.</p></article>
+<article class="card"><span class="num">02 · THƠ TRUNG ĐẠI</span><h3>Yên Tử sơn Long Động tự</h3><p>Địa danh Long Động hiện lên trong mối liên hệ với lịch sử Phật giáo và cảnh sắc núi rừng.</p></article>
+<article class="card"><span class="num">03 · CẢM HỨNG YÊN TỬ</span><h3>Thiên nhiên và tư tưởng</h3><p>Mây núi, rừng trúc, suối nguồn trở thành hình ảnh biểu đạt khát vọng thanh nhàn và hài hòa với tự nhiên.</p></article>
+</div>
+<div class="quote">Lưu ý biên tập: hãy đối chiếu nguyên văn, tác giả, dị bản và thông tin thư mục với ấn bản hoặc nguồn văn bản tin cậy trước khi công bố trích dẫn thơ.</div>
+</div></section>
+
+<section id="di-san"><div class="wrap">
+<div class="section-kicker">Lịch sử · Văn hóa · Thiên nhiên</div><h2 class="section-title">Yên Tử – miền di sản</h2>
+<p class="lead">Không gian Yên Tử được tạo nên bởi sự gắn kết giữa con người, cảnh quan, kiến trúc và đời sống tinh thần.</p>
+<div class="heritage-grid">
+<article class="heritage"><small>Nhân vật lịch sử</small><h3>Trần Nhân Tông</h3><p>Trần Nhân Tông (1258–1308), tên húy Trần Khâm, là vị vua thứ ba triều Trần. Sau khi nhường ngôi, ông gắn bó với núi Yên Tử, tu hành và góp phần hình thành Thiền phái Trúc Lâm.</p></article>
+<article class="heritage"><small>Tư tưởng Phật giáo</small><h3>Thiền phái Trúc Lâm</h3><p>Thiền phái Trúc Lâm thể hiện sự kết hợp giữa tu dưỡng tinh thần, trách nhiệm với cuộc đời và giá trị đạo đức. Tư tưởng “Cư trần lạc đạo” gợi cách tu dưỡng ngay trong đời sống thường nhật.</p></article>
+<article class="heritage"><small>Di tích tiêu biểu</small><h3>Chùa Hoa Yên</h3><p>Nằm trên sườn núi trong không gian kết hợp giữa kiến trúc, rừng cây và cảnh quan núi cao. Chùa gắn với dấu ấn lịch sử và cảm hứng thơ ca về Yên Tử.</p></article>
+<article class="heritage"><small>Biểu tượng đỉnh núi</small><h3>Chùa Đồng</h3><p>Nằm trên đỉnh núi Yên Tử, gắn với hành trình hành hương và đời sống tín ngưỡng. Công trình bằng đồng nổi bật giữa không gian núi cao, mây và sương.</p></article>
+<article class="heritage"><small>Địa danh văn hóa</small><h3>Long Động</h3><p>Địa danh gắn với lịch sử Phật giáo và hệ thống di tích Yên Tử, được nhắc đến trong thơ văn trung đại.</p></article>
+<article class="heritage"><small>Không gian cảnh quan</small><h3>Rừng trúc, mây trời và suối thác</h3><p>Rừng trúc gợi vẻ thanh cao; mây trời tạo cảm giác khoáng đạt; suối và thác làm nên âm thanh, nhịp điệu của núi rừng.</p></article>
+</div>
+</div></section>
+
+<section id="ban-do" class="soft"><div class="wrap">
+<div class="section-kicker">Lên kế hoạch tham quan</div><h2 class="section-title">Bản đồ và chỉ đường đến Yên Tử</h2>
+<p class="lead">Xem vị trí khu di tích trên bản đồ. Bạn có thể cho phép trình duyệt truy cập vị trí để mở chỉ đường từ nơi đang đứng.</p>
+<div class="map-layout">
+<div class="map-panel"><h3>Khám phá đường đến non thiêng</h3>
+<p><strong>Điểm đến:</strong> Khu di tích và danh thắng Yên Tử, phường Yên Tử, tỉnh Quảng Ninh, Việt Nam.</p>
+<p>Bản đồ được nhúng từ Google Maps. Chọn “Chỉ đường từ vị trí của tôi” để sử dụng vị trí thiết bị (cần cấp quyền định vị).</p>
+<div class="map-actions"><button class="btn btn-green" onclick="directionsFromMe()">◎ Chỉ đường từ vị trí của tôi</button><a class="btn btn-light" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Khu+di+tich+Yen+Tu%2C+Quang+Ninh%2C+Vietnam">Mở Google Maps ↗</a></div>
+<p id="location-status" class="notice" aria-live="polite">Nếu không muốn chia sẻ vị trí, bạn vẫn có thể mở Google Maps và tự nhập điểm xuất phát.</p>
+</div>
+<iframe class="map-frame" title="Bản đồ Google Maps khu di tích Yên Tử" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Khu%20di%20tich%20Yen%20Tu%2C%20Quang%20Ninh%2C%20Vietnam&output=embed"></iframe>
+</div></div></section>
+
+<section id="am-thuc"><div class="wrap">
+<div class="food-head"><div><div class="section-kicker">Hương vị vùng non thiêng</div><h2 class="section-title">Gợi ý địa điểm ăn uống</h2><p class="lead">Một vài địa chỉ trong và gần khu di tích để bạn tham khảo sau hành trình tham quan.</p></div></div>
+<div class="food-grid">
+<article class="food-card"><div class="food-photo">🍚</div><div class="food-body"><span class="tag">Món Việt · Cơm quê</span><h3>Cơm Quê Làng Nương</h3><p>Gợi ý thử măng trúc xào, cá khe chiên lá lốt và các món mang hương vị địa phương. Nằm trong khu di tích Yên Tử.</p><div class="food-links"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Com+Que+Lang+Nuong+Yen+Tu">Xem bản đồ ↗</a><a target="_blank" rel="noopener" href="https://yentutunglam.com.vn/am-thuc/com-que-lang-nuong/">Thông tin nhà hàng ↗</a></div></div></article>
+<article class="food-card"><div class="food-photo">🌿</div><div class="food-body"><span class="tag">Ẩm thực · Không gian ven suối</span><h3>Nhà hàng Ven Suối</h3><p>Không gian gần suối Giải Oan, phù hợp nghỉ chân và thưởng thức các món mang hương vị núi rừng Yên Tử.</p><div class="food-links"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Nha+hang+Ven+Suoi+Yen+Tu">Xem bản đồ ↗</a><a target="_blank" rel="noopener" href="https://yentutunglam.com.vn/am-thuc/ven-suoi/">Thông tin nhà hàng ↗</a></div></div></article>
+<article class="food-card"><div class="food-photo">🍽️</div><div class="food-body"><span class="tag">Nhà hàng trong khu di tích</span><h3>Thọ Quang Restaurant</h3><p>Nhà hàng tại khu Legacy Yên Tử – MGallery, phù hợp tham khảo nếu muốn trải nghiệm ẩm thực trong không gian nghỉ dưỡng.</p><div class="food-links"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tho+Quang+Restaurant+Legacy+Yen+Tu">Xem bản đồ ↗</a></div></div></article>
+<article class="food-card"><div class="food-photo">🥬</div><div class="food-body"><span class="tag">Ẩm thực thuần chay</span><h3>Di Lặc Gia Viên Vegan</h3><p>Lựa chọn tham khảo cho du khách muốn dùng bữa chay, các món Việt thanh đạm tại khu vực Cầu Sến, Yên Tử.</p><div class="food-links"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Di+Lac+Gia+Vien+Vegan+Yen+Tu">Xem bản đồ ↗</a></div></div></article>
+<article class="food-card"><div class="food-photo">🥣</div><div class="food-body"><span class="tag">Món Việt · Gần khu di tích</span><h3>Nhà hàng Yên Sơn</h3><p>Địa điểm ăn uống tại khu vực Yên Tử, gần bến xe Dốc Hạ Kiệu; có thể cân nhắc khi đi tham quan theo nhóm.</p><div class="food-links"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Nha+hang+Yen+Son+Yen+Tu">Xem bản đồ ↗</a></div></div></article>
+<article class="food-card"><div class="food-photo">🍲</div><div class="food-body"><span class="tag">Ẩm thực địa phương</span><h3>Nhà hàng Mai Chi</h3><p>Quán ăn địa phương ở khu Nam Mẫu, có thể tham khảo cho bữa cơm Việt sau khi tham quan.</p><div class="food-links"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Nha+hang+Mai+Chi+62+Yen+Tu">Xem bản đồ ↗</a></div></div></article>
+</div>
+<p class="notice">Thông tin địa điểm có thể thay đổi. Bạn nên kiểm tra giờ hoạt động, thực đơn, giá và liên hệ trước khi đến; các liên kết bản đồ mở kết quả tìm kiếm theo tên địa điểm.</p>
+</div></section>
+
+<section id="thu-thach" class="soft"><div class="wrap">
+<div class="section-kicker">Kiểm tra kiến thức</div><h2 class="section-title">Thử thách Yên Tử</h2><p class="lead">Trả lời câu hỏi để ôn lại những dấu mốc lịch sử và giá trị văn hóa của vùng non thiêng.</p>
+<div class="quiz"><p class="quiz-q" id="question">Câu 1. Nhân vật lịch sử nào gắn bó với Yên Tử và sự hình thành Thiền phái Trúc Lâm?</p><div class="answers" id="answers"></div><div class="quiz-result" id="result" aria-live="polite"></div><div class="quiz-bottom"><span id="score">Đã trả lời: 0 · Đúng: 0</span><button class="btn btn-green" id="next" onclick="nextQuestion()">Câu tiếp theo →</button></div></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>YÊN TỬ – DẤU ẤN THƠ VĂN VÀ MIỀN DI SẢN</strong><p>Văn học kể chuyện – Di sản lưu dấu – Văn hóa lan tỏa</p></div><p>Không gian khám phá văn học và di sản Yên Tử</p></div></footer>
+<script>
+const destination = "Khu di tích Yên Tử, Quảng Ninh, Việt Nam";
+function directionsFromMe(){
+ const status=document.getElementById('location-status');
+ if(!navigator.geolocation){status.textContent="Trình duyệt không hỗ trợ định vị. Hãy mở Google Maps và nhập điểm xuất phát.";return;}
+ status.textContent="Đang xác định vị trí thiết bị…";
+ navigator.geolocation.getCurrentPosition(pos=>{
+   const {latitude,longitude}=pos.coords;
+   const url=`https://www.google.com/maps/dir/?api=1&origin=${latitude},${longitude}&destination=${encodeURIComponent(destination)}&travelmode=driving`;
+   status.textContent="Đã xác định vị trí. Google Maps sẽ mở tuyến đường đến Yên Tử.";
+   window.open(url,"_blank","noopener");
+ },err=>{
+   status.textContent=err.code===1?"Bạn chưa cấp quyền định vị. Có thể mở Google Maps và nhập điểm xuất phát thủ công.":"Chưa lấy được vị trí. Vui lòng thử lại hoặc mở Google Maps.";
+ },{enableHighAccuracy:true,timeout:10000,maximumAge:60000});
+}
+const quiz=[
+ {q:"Nhân vật lịch sử nào gắn bó với Yên Tử và sự hình thành Thiền phái Trúc Lâm?",a:["Trần Nhân Tông","Trần Hưng Đạo","Lý Thái Tổ","Nguyễn Trãi"],c:0},
+ {q:"Chùa Đồng nằm ở đâu?",a:["Chân núi","Đỉnh núi Yên Tử","Bên bờ biển","Trung tâm Uông Bí"],c:1},
+ {q:"Thiền phái Trúc Lâm gắn với vị vua nào của triều Trần?",a:["Trần Thái Tông","Trần Thánh Tông","Trần Nhân Tông","Trần Anh Tông"],c:2},
+ {q:"Hình ảnh nào thường gợi nhắc vẻ thanh cao trong không gian Yên Tử?",a:["Rừng trúc","Sa mạc","Cánh đồng muối","Đồi cát"],c:0},
+ {q:"Yên Tử thuộc tỉnh nào của Việt Nam?",a:["Lạng Sơn","Quảng Ninh","Ninh Bình","Lào Cai"],c:1}
+];
+let qi=0,answered=0,correct=0,locked=false;
+function renderQuestion(){
+ const q=quiz[qi];document.getElementById('question').textContent=`Câu ${qi+1}. ${q.q}`;
+ const box=document.getElementById('answers');box.innerHTML='';locked=false;
+ q.a.forEach((v,i)=>{const b=document.createElement('button');b.className='answer';b.textContent=String.fromCharCode(65+i)+'. '+v;b.onclick=()=>choose(i,b);box.appendChild(b)});
+ document.getElementById('result').textContent='';
+ document.getElementById('next').textContent=qi===quiz.length-1?'Làm lại ↻':'Câu tiếp theo →';
+}
+function choose(i,button){
+ if(locked)return;locked=true;answered++;
+ const q=quiz[qi],buttons=[...document.querySelectorAll('.answer')];
+ buttons[q.c].classList.add('correct');
+ if(i===q.c){correct++;document.getElementById('result').textContent='Chính xác! Bạn đã nắm được kiến thức về Yên Tử.'}
+ else{button.classList.add('wrong');document.getElementById('result').textContent='Chưa chính xác. Đáp án đúng được đánh dấu màu xanh.'}
+ document.getElementById('score').textContent=`Đã trả lời: ${answered} · Đúng: ${correct}`;
+}
+function nextQuestion(){if(qi===quiz.length-1){qi=0;answered=0;correct=0;document.getElementById('score').textContent='Đã trả lời: 0 · Đúng: 0'}else qi++;renderQuestion()}
+renderQuestion();
+</script>
+</body></html>
